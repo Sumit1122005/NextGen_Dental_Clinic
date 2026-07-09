@@ -1,0 +1,407 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Staff Portal | Tathastu Dental Clinic</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-on-surface": "#eef0ff",
+            "error": "#ba1a1a",
+            "on-secondary-fixed": "#001f27",
+            "on-tertiary-fixed-variant": "#005236",
+            "primary": "#00355f",
+            "secondary-fixed": "#afecff",
+            "surface-dim": "#d2d9f4",
+            "on-surface-variant": "#42474f",
+            "inverse-surface": "#283044",
+            "on-tertiary-fixed": "#002113",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#001c37",
+            "on-tertiary-container": "#3dd197",
+            "on-background": "#131b2e",
+            "surface-variant": "#dae2fd",
+            "on-primary-container": "#8ebdf9",
+            "inverse-primary": "#a0c9ff",
+            "on-secondary-container": "#005f71",
+            "on-secondary-fixed-variant": "#004e5d",
+            "on-error-container": "#93000a",
+            "tertiary-fixed-dim": "#4edea3",
+            "primary-fixed-dim": "#a0c9ff",
+            "surface-container": "#eaedff",
+            "surface": "#faf8ff",
+            "secondary-container": "#50dcff",
+            "surface-container-low": "#f2f3ff",
+            "surface-tint": "#2d6197",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#d2e4ff",
+            "surface-container-highest": "#dae2fd",
+            "outline": "#727780",
+            "secondary": "#00687b",
+            "surface-container-lowest": "#ffffff",
+            "on-error": "#ffffff",
+            "outline-variant": "#c2c7d1",
+            "surface-bright": "#faf8ff",
+            "tertiary": "#003c27",
+            "surface-container-high": "#e2e7ff",
+            "primary-container": "#0f4c81",
+            "error-container": "#ffdad6",
+            "background": "#faf8ff",
+            "tertiary-fixed": "#6ffbbe",
+            "on-surface": "#131b2e",
+            "tertiary-container": "#005539",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed-variant": "#07497d",
+            "secondary-fixed-dim": "#48d7f9"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "24px",
+            "section-gap": "80px",
+            "container-max": "1280px",
+            "margin-mobile": "20px",
+            "unit": "8px",
+            "margin-desktop": "48px"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-caps": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700"}],
+            "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .text-balance {
+      text-wrap: balance;
+    }
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden min-h-screen flex flex-col justify-between">
+<!-- TopNavBar Navigation Shell -->
+<nav class="fixed w-full top-0 z-50 bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-xl shadow-[0px_4px_20px_rgba(15,76,129,0.06)]">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-desktop py-4">
+<div class="font-display-lg text-display-lg text-primary dark:text-primary-fixed-dim tracking-tight">
+        Tathastu Staff
+      </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="/index.html">View Website</a>
+<span class="text-outline-variant">|</span>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed border-b-2 border-secondary pb-1 transition-all" href="/admin.html">Dashboard</a>
+</div>
+<div class="flex items-center gap-2 text-primary font-bold">
+  <span class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+  <span class="font-label-caps text-label-caps">Secure Session</span>
+</div>
+</div>
+</nav>
+
+<!-- Admin Main Container -->
+<main class="flex-1 pt-32 pb-20 max-w-container-max w-full mx-auto px-margin-desktop space-y-10">
+  
+  <!-- Header Info -->
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+    <div>
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 mb-2">
+        <span class="material-symbols-outlined text-[14px]">shield</span>
+        <span class="font-label-caps text-[10px] uppercase tracking-wider">Clinique Coordinator</span>
+      </div>
+      <h1 class="font-display-lg text-[32px] text-primary">Appointment Dashboard</h1>
+      <p class="font-body-md text-on-surface-variant text-[15px]">View and manage patient consults, update statuses, and check clinician timetables.</p>
+    </div>
+    <button onclick="loadAppointments()" class="flex items-center gap-2 bg-primary hover:bg-primary-container text-on-primary font-label-caps text-label-caps px-6 py-3 rounded-xl transition-all shadow-md active:scale-95">
+      <span class="material-symbols-outlined text-[18px]">sync</span>
+      Refresh Stream
+    </button>
+  </div>
+
+  <!-- Stat Cards Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+    
+    <!-- Total Bookings -->
+    <div class="glass-card p-6 rounded-3xl border border-outline-variant/20 flex items-center justify-between shadow-sm">
+      <div class="space-y-1">
+        <span class="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-wider">Total Inquiries</span>
+        <div class="font-headline-md text-primary text-[28px] font-bold" id="stat-total">0</div>
+      </div>
+      <div class="w-12 h-12 bg-primary/10 text-primary rounded-2xl flex items-center justify-center">
+        <span class="material-symbols-outlined text-[24px]">ballot</span>
+      </div>
+    </div>
+
+    <!-- Pending Confirmation -->
+    <div class="glass-card p-6 rounded-3xl border border-outline-variant/20 flex items-center justify-between shadow-sm">
+      <div class="space-y-1">
+        <span class="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-wider">Pending Action</span>
+        <div class="font-headline-md text-amber-600 text-[28px] font-bold" id="stat-pending">0</div>
+      </div>
+      <div class="w-12 h-12 bg-amber-500/10 text-amber-600 rounded-2xl flex items-center justify-center">
+        <span class="material-symbols-outlined text-[24px]">pending_actions</span>
+      </div>
+    </div>
+
+    <!-- Confirmed Bookings -->
+    <div class="glass-card p-6 rounded-3xl border border-outline-variant/20 flex items-center justify-between shadow-sm">
+      <div class="space-y-1">
+        <span class="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-wider">Confirmed Slots</span>
+        <div class="font-headline-md text-tertiary text-[28px] font-bold" id="stat-confirmed">0</div>
+      </div>
+      <div class="w-12 h-12 bg-tertiary/10 text-tertiary rounded-2xl flex items-center justify-center">
+        <span class="material-symbols-outlined text-[24px]">check_circle</span>
+      </div>
+    </div>
+
+    <!-- Cancelled Bookings -->
+    <div class="glass-card p-6 rounded-3xl border border-outline-variant/20 flex items-center justify-between shadow-sm">
+      <div class="space-y-1">
+        <span class="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-wider">Cancelled</span>
+        <div class="font-headline-md text-error text-[28px] font-bold" id="stat-cancelled">0</div>
+      </div>
+      <div class="w-12 h-12 bg-error/10 text-error rounded-2xl flex items-center justify-center">
+        <span class="material-symbols-outlined text-[24px]">cancel</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Filters & List Section -->
+  <div class="glass-card rounded-[32px] border border-outline-variant/20 shadow-sm overflow-hidden flex flex-col">
+    
+    <!-- Table Toolbar -->
+    <div class="p-6 border-b border-outline-variant/15 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-primary/5">
+      <h3 class="font-headline-md text-[18px] text-primary">Logged Appointments</h3>
+      
+      <!-- Filter Inputs -->
+      <div class="flex flex-wrap items-center gap-4">
+        <!-- Filter Doctor -->
+        <div>
+          <select id="filter-doctor" onchange="applyFilters()"
+            class="bg-white border border-outline-variant/30 rounded-xl px-4 py-2 text-[13px] text-primary focus:border-secondary focus:ring-1 focus:ring-secondary focus:outline-none transition-all">
+            <option value="All">All Specialists</option>
+            <option value="Dr. Sarah Bennett">Dr. Sarah Bennett</option>
+            <option value="Dr. Aaron Vance">Dr. Aaron Vance</option>
+            <option value="Dr. Priya Sharma">Dr. Priya Sharma</option>
+          </select>
+        </div>
+        <!-- Filter Status -->
+        <div>
+          <select id="filter-status" onchange="applyFilters()"
+            class="bg-white border border-outline-variant/30 rounded-xl px-4 py-2 text-[13px] text-primary focus:border-secondary focus:ring-1 focus:ring-secondary focus:outline-none transition-all">
+            <option value="All">All Statuses</option>
+            <option value="Pending">Pending</option>
+            <option value="Confirmed">Confirmed</option>
+            <option value="Cancelled">Cancelled</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Table Container -->
+    <div class="overflow-x-auto min-h-[300px]">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="border-b border-outline-variant/10 text-primary font-label-caps text-[11px] tracking-wider bg-surface-container/50">
+            <th class="p-6">ID</th>
+            <th class="p-6">Patient details</th>
+            <th class="p-6">Specialist</th>
+            <th class="p-6">Service</th>
+            <th class="p-6">Date &amp; Time</th>
+            <th class="p-6">Status</th>
+            <th class="p-6 text-right">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="appointment-rows" class="divide-y divide-outline-variant/10 text-[14px]">
+          <!-- Loaded dynamically -->
+          <tr>
+            <td colspan="7" class="p-12 text-center text-on-surface-variant">
+              <span class="animate-spin inline-block w-6 h-6 border-[3px] border-primary border-t-transparent rounded-full mr-2"></span>
+              Synchronizing with database...
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+</main>
+
+<footer class="w-full py-6 border-t border-outline-variant/10 text-center bg-surface-container-lowest text-[13px] text-outline">
+  <p>© 2024 Tathastu Dental Clinic - Coordinator Staff Portal. All records secure.</p>
+</footer>
+
+<!-- App JS Logic -->
+<script>
+  let allAppointments = [];
+
+  document.addEventListener('DOMContentLoaded', () => {
+    loadAppointments();
+  });
+
+  async function loadAppointments() {
+    const tbody = document.getElementById('appointment-rows');
+    try {
+      const response = await fetch('/api/appointments');
+      const result = await response.json();
+      
+      if (response.ok && result.success) {
+        allAppointments = result.data;
+        updateStatistics(allAppointments);
+        applyFilters();
+      } else {
+        tbody.innerHTML = `<tr><td colspan="7" class="p-12 text-center text-error font-semibold">Error connecting to DB: ${result.message}</td></tr>`;
+      }
+    } catch (err) {
+      console.error('Error fetching appointments:', err);
+      tbody.innerHTML = `<tr><td colspan="7" class="p-12 text-center text-error font-semibold">Could not resolve backend server connection.</td></tr>`;
+    }
+  }
+
+  function updateStatistics(appointments) {
+    const total = appointments.length;
+    const pending = appointments.filter(a => a.status === 'Pending').length;
+    const confirmed = appointments.filter(a => a.status === 'Confirmed').length;
+    const cancelled = appointments.filter(a => a.status === 'Cancelled').length;
+
+    document.getElementById('stat-total').textContent = total;
+    document.getElementById('stat-pending').textContent = pending;
+    document.getElementById('stat-confirmed').textContent = confirmed;
+    document.getElementById('stat-cancelled').textContent = cancelled;
+  }
+
+  function applyFilters() {
+    const docFilter = document.getElementById('filter-doctor').value;
+    const statusFilter = document.getElementById('filter-status').value;
+
+    let filtered = allAppointments;
+
+    if (docFilter !== 'All') {
+      filtered = filtered.filter(a => a.doctor === docFilter);
+    }
+    if (statusFilter !== 'All') {
+      filtered = filtered.filter(a => a.status === statusFilter);
+    }
+
+    renderRows(filtered);
+  }
+
+  function renderRows(appointments) {
+    const tbody = document.getElementById('appointment-rows');
+    if (appointments.length === 0) {
+      tbody.innerHTML = `
+        <tr>
+          <td colspan="7" class="p-12 text-center text-on-surface-variant flex flex-col items-center gap-2 justify-center">
+            <span class="material-symbols-outlined text-[40px] opacity-25">clinical_notes</span>
+            No appointments matched your query.
+          </td>
+        </tr>`;
+      return;
+    }
+
+    tbody.innerHTML = appointments.map(app => {
+      let statusBadge = '';
+      if (app.status === 'Pending') {
+        statusBadge = `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-700 font-headline-md text-[11px] font-bold">Pending</span>`;
+      } else if (app.status === 'Confirmed') {
+        statusBadge = `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-container/30 border border-tertiary-container/30 text-tertiary font-headline-md text-[11px] font-bold">Confirmed</span>`;
+      } else {
+        statusBadge = `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container/40 border border-error-container/30 text-error font-headline-md text-[11px] font-bold">Cancelled</span>`;
+      }
+
+      // Actions logic
+      const showConfirm = app.status !== 'Confirmed';
+      const showCancel = app.status !== 'Cancelled';
+
+      return `
+        <tr class="hover:bg-primary/5 transition-colors">
+          <td class="p-6 text-outline font-semibold">#${app.id}</td>
+          <td class="p-6">
+            <div class="font-headline-md text-[14px] text-primary">${app.name}</div>
+            <div class="text-[12px] text-on-surface-variant">${app.phone} &bull; ${app.email}</div>
+          </td>
+          <td class="p-6 font-headline-md text-[13px] text-primary">${app.doctor.split(' ').slice(1).join(' ')}</td>
+          <td class="p-6 text-on-surface-variant">${app.service}</td>
+          <td class="p-6">
+            <div class="font-headline-md text-[13px] text-primary">${app.date}</div>
+            <div class="text-[12px] text-on-surface-variant">${app.time}</div>
+          </td>
+          <td class="p-6">${statusBadge}</td>
+          <td class="p-6 text-right space-x-1 whitespace-nowrap">
+            ${showConfirm ? `
+              <button onclick="updateStatus(${app.id}, 'Confirmed')" title="Confirm Booking"
+                class="w-9 h-9 rounded-xl bg-tertiary-container/40 text-tertiary hover:bg-tertiary hover:text-white transition-all inline-flex items-center justify-center active:scale-90">
+                <span class="material-symbols-outlined text-[18px]">check</span>
+              </button>
+            ` : ''}
+            ${showCancel ? `
+              <button onclick="updateStatus(${app.id}, 'Cancelled')" title="Cancel Booking"
+                class="w-9 h-9 rounded-xl bg-error-container/40 text-error hover:bg-error hover:text-white transition-all inline-flex items-center justify-center active:scale-90">
+                <span class="material-symbols-outlined text-[18px]">close</span>
+              </button>
+            ` : ''}
+          </td>
+        </tr>
+      `;
+    }).join('');
+  }
+
+  async function updateStatus(id, status) {
+    try {
+      const response = await fetch(`/api/appointments/${id}/status`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ status })
+      });
+
+      const result = await response.json();
+      if (response.ok && result.success) {
+        // Refresh local data state
+        loadAppointments();
+      } else {
+        alert(result.message || 'Failed to update booking status.');
+      }
+    } catch (err) {
+      console.error('Update status error:', err);
+      alert('Could not sync request with server.');
+    }
+  }
+</script>
+</body></html>
